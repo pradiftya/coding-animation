@@ -1,0 +1,19 @@
+html,body{
+  margin:0;
+  overflow:hidden;
+  background:radial-gradient(circle at bottom,#0b1d3a,#000 70%);
+}
+canvas{display:block;}
+#start{
+  position:fixed;
+  inset:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-family:Arial;
+  font-size:28px;
+  color:white;
+  background:rgba(0,0,0,.6);
+  cursor:pointer;
+  z-index:10;
+}
